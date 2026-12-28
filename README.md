@@ -11,3 +11,10 @@ as a administrator, I want to add , update and delete events, so that I can mana
 as a faculty member, I want to monitor student participation , so that I can track student activities.
 as a student, I want to view event details, so that I can understand event information.
 
+### acceptance Criteria
+student registration
+given: student is logged into the system.
+when :student enters valid registration details.
+then: student should be registered successfully.
+
+
