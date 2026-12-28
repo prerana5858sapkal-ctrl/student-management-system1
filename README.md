@@ -15,6 +15,6 @@ as a student, I want to view event details, so that I can understand event infor
 student registration
 given: student is logged into the system.
 when :student enters valid registration details.
-then: student should be registered successfully.
+then: student should be registered successfully
 
 
